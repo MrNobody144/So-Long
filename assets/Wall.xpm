@@ -1,0 +1,26 @@
+/* XPM */
+static char *Wall1728368110[] = {
+/* columns rows colors chars-per-pixel */
+"16 16 4 1 ",
+"  c #AA7959",
+". c #78A158",
+"X c #A4C263",
+"o c #C0D470",
+/* pixels */
+"..X..XX.X.X.X...",
+".XXXoXXooXXooXX.",
+".XXoXoooooooooX.",
+"XXoooooooooooooX",
+".XoooooooooooooX",
+"Xoooooooooooooo.",
+"XXooooooooooooo.",
+".Xooooooooooooo.",
+"XooooooooooooooX",
+"XooooooooooooooX",
+".ooooooooXooooo.",
+".ooooooooooooooX",
+".oXooooooooooooX",
+"Xoooooooooooooo.",
+".XXXXXXXXXXXXXX.",
+" .X..X..X.XX... "
+};

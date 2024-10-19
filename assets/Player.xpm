@@ -1,0 +1,30 @@
+/* XPM */
+static char *Player1728368109[] = {
+/* columns rows colors chars-per-pixel */
+"16 16 8 1 ",
+"  c #EAE178",
+". c #5C4E92",
+"X c #766DAA",
+"o c #E8B5AC",
+"O c #E8CFA6",
+"+ c #DDD5DE",
+"@ c #F3D8C5",
+"# c #F3F2C0",
+/* pixels */
+"OO....OOOO....OO",
+"O.####.OO.####.O",
+"O.ooo#....#ooo.O",
+"O.ooo#++++#ooo.O",
+"O.####++++####.O",
+"O.####++++####.O",
+"..############..",
+"O.#..######..#.O",
+"..############..",
+"O.@@@######@@@.O",
+"OO...XXXXXX...OO",
+"O.+##XX #XX##+.O",
+"O.+####  ####+.O",
+"OO...######...OO",
+"OOO..++..++..OOO",
+"OOOOO..OO..OOOOO"
+};
